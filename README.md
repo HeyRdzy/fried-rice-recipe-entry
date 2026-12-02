@@ -11,22 +11,22 @@ flat into a screaming-hot wok and left untouched until a crackling golden
 crust forms, then broken up — socarrat-style, the crust is the upgrade, not
 a garnish. Every amount is exact and internally consistent, every step has a
 time and a heat level, two variations and three tips keep the grains
-separate, smoky and never soggy. 993 characters, inside the 1000-character
+separate, smoky and never soggy. 998 characters, inside the 1000-character
 gate.
 
 ## The recipe
 
 > CRISPY-BOTTOM PRESS FRIED RICE
-> 300 g day-old rice (2 cups); 150 g chicken thigh, diced 1 cm; 2 large eggs; 100 g frozen peas+carrots; 3 garlic cloves, 1 tbsp ginger, 3 spring onions.
+> 316 g day-old rice (2 cups); 150 g chicken thigh, diced 1 cm; 2 large eggs; 100 g frozen peas+carrots; 3 garlic cloves, 1 tbsp ginger, 3 spring onions.
 > SAUCE: 1 tbsp soy, 1 tsp dark soy, 1 tsp oyster sauce, 1 tsp sesame oil, 1/2 tsp sugar, pinch white pepper.
 > 1. Mix sauce. Wok screaming-hot, 1 tbsp oil, fry chicken 3-4 min till brown; remove.
 > 2. 1 tsp oil, scramble eggs 30 sec till set; remove.
 > 3. 1 tbsp oil, garlic+ginger 30 sec, veg 1 min on high.
-> 4. Rice+sauce in, toss 2 min on high.
-> 5. THE PRESS: spread flat, press down, leave untouched 2-3 min till golden crust crackles; break it up.
-> 6. Chicken+egg+spring onions back in, toss 30 sec.
+> 4. Rice in, toss 2 min; sauce round edge, toss 30 sec.
+> 5. THE PRESS: spread flat, press down, leave 2-3 min till crust crackles; break it up.
+> 6. Chicken+egg+spring onions in; serve at once, crust shattering.
 > VARIATIONS: (1) Prawn: 150 g prawns instead, 2 min. (2) Veggie: 150 g mushrooms+tofu instead, +1 tsp chilli crisp.
-> TIPS: Separate: cold day-old rice only; fresh rice steams and clumps. Smoky: wok screaming-hot first; never crowd it. Never soggy: sauce round the edge, not on the rice, so the crust stays shattering.
+> TIPS: Separate: cold day-old rice only; fresh rice steams and clumps. Smoky: wok hot first; never crowd it. Never soggy: sauce round the edge, not on the rice, so the crust stays shattering.
 
 ## Why this recipe
 
@@ -38,14 +38,21 @@ tips write themselves (cold day-old rice so grains stay separate, a
 screaming-hot wok for smoke, sauce round the edge so the crust never goes
 soggy). The sauce is balanced, not muddy: light soy for salt, dark soy for
 colour, oyster sauce for savoury depth, sesame oil for aroma, a little
-sugar and white pepper to round it. Every number pays off: the 300 g of
+sugar and white pepper to round it. Every number pays off: the 316 g of
 rice is the 2 cups pressed in step 5, the sauce mixed in step 1 is poured
-in step 4, the 2–3 minute press is what makes the crust, and the recipe
-ends on the eating moment — the crust staying shattering.
+round the edge in step 4, the 2–3 minute press is what makes the crust,
+and the recipe ends on the eating moment — served at once, crust
+shattering.
+
+Revision (v2): step 4 used to say "Rice+sauce in", dumping the sauce
+straight onto the rice — which contradicted the never-soggy tip ("sauce
+round the edge, not on the rice"). Now the step does what the tip says:
+rice in first, sauce round the edge, so the crust stays shattering. Step 6
+no longer ends on a flat toss; it ends on the eating moment.
 
 ## Amounts, checked
 
-- 300 g cooked rice = 2 cups (~150 g a cup) — the bowl the recipe starts from.
+- 316 g cooked rice = 2 cups (158 g a cup, USDA) — the bowl the recipe starts from.
 - 150 g chicken thigh, diced 1 cm — browns in 3–4 min in a screaming-hot wok.
 - 2 large eggs — scrambled soft in 30 seconds, folded back in at the end.
 - 100 g frozen peas and carrots — 1 minute on high heat, no pre-cooking.
